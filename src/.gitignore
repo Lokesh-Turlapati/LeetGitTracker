@@ -7,7 +7,7 @@ target/
 
 # Local environment & secret property files
 .env
-.env.*
-.env.properties
+main/resources/.env.properties
+main/resources/.env.properties
 application-local.properties
 application-local.yml
